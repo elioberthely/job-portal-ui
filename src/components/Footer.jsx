@@ -149,10 +149,32 @@ const Footer = () => {
                 <span className="relative z-10">Terms of Service</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
-              <a className="group relative hover:text-white transition-colors duration-300">
+              <button
+                type="button"
+                aria-describedby="cookie-policy-tooltip"
+                className="group relative cursor-pointer hover:text-white focus:outline-none focus-visible:text-white transition-colors duration-300"
+              >
                 <span className="relative z-10">Cookie Policy</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
-              </a>
+                <span className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 -inset-2"></span>
+
+                {/* Cookie Policy tooltip */}
+                <span
+                  id="cookie-policy-tooltip"
+                  role="tooltip"
+                  className="block absolute bottom-full left-1/2 z-20 mb-4 w-72 -translate-x-1/2 translate-y-2 rounded-xl border border-gray-700/50 bg-gray-800/95 p-4 text-left shadow-2xl backdrop-blur-sm invisible opacity-0 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:visible group-focus-visible:opacity-100 group-focus-visible:translate-y-0 transition-all duration-300"
+                >
+                  <span className="mb-2 block text-sm font-bold bg-gradient-to-r from-primary-400 to-purple-400 bg-clip-text text-transparent">
+                    Cookie Policy
+                  </span>
+                  <span className="block text-xs leading-relaxed text-gray-300">
+                    We use cookies and local storage to keep you signed in,
+                    remember your preferences, and improve your experience on
+                    JobPortal. You can manage or clear them anytime from your
+                    browser settings.
+                  </span>
+                  <span className="absolute left-1/2 top-full -mt-1.5 h-3 w-3 -translate-x-1/2 rotate-45 border-b border-r border-gray-700/50 bg-gray-800/95"></span>
+                </span>
+              </button>
               <Link
                 to="/contact"
                 className="group relative hover:text-white transition-colors duration-300"

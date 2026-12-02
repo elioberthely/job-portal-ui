@@ -141,10 +141,32 @@ const Footer = () => {
 
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex flex-wrap justify-center md:justify-start gap-6 text-sm text-gray-400 mb-6 md:mb-0">
-              <a className="group relative hover:text-white transition-colors duration-300">
+              <button
+                type="button"
+                aria-describedby="privacy-policy-tooltip"
+                className="group relative cursor-pointer hover:text-white focus:outline-none focus-visible:text-white transition-colors duration-300"
+              >
                 <span className="relative z-10">Privacy Policy</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
-              </a>
+                <span className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 -inset-2"></span>
+
+                {/* Privacy Policy tooltip */}
+                <span
+                  id="privacy-policy-tooltip"
+                  role="tooltip"
+                  className="block absolute bottom-full left-0 z-20 mb-4 w-72 translate-y-2 rounded-xl border border-gray-700/50 bg-gray-800/95 p-4 text-left shadow-2xl backdrop-blur-sm invisible opacity-0 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:visible group-focus-visible:opacity-100 group-focus-visible:translate-y-0 transition-all duration-300 md:left-1/2 md:-translate-x-1/2"
+                >
+                  <span className="mb-2 block text-sm font-bold bg-gradient-to-r from-primary-400 to-purple-400 bg-clip-text text-transparent">
+                    Privacy Policy
+                  </span>
+                  <span className="block text-xs leading-relaxed text-gray-300">
+                    We respect your privacy. JobPortal only collects the
+                    information needed to create your account, match you with
+                    jobs, and share your applications with employers you choose.
+                    We never sell your personal data to third parties.
+                  </span>
+                  <span className="absolute left-6 top-full -mt-1.5 h-3 w-3 -translate-x-1/2 rotate-45 border-b border-r border-gray-700/50 bg-gray-800/95 md:left-1/2"></span>
+                </span>
+              </button>
               <button
                 type="button"
                 aria-describedby="terms-of-service-tooltip"

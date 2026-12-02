@@ -3,6 +3,8 @@ Video 21 - 00:20
 1) Descargamos el proyecto que propone el curso 
     ### corre el proyecto y lo revisa solamente no hace nada mas
 
+
+
 Video 23 - 2:00
 2) Revisa el archivo claude.md que tiene las instrucciones
 
